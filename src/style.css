@@ -1,0 +1,63 @@
+:root{color:#1f3048;background:#f4f6fb;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px}
+a{color:inherit}
+button, a, input, [tabindex]{outline-offset:3px}
+button:focus-visible,a:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid #3476cf}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:absolute;z-index:100;top:8px;left:8px;background:#fff;color:#25486d;padding:8px 11px;border-radius:4px}
+.desk{min-height:100vh;display:grid;grid-template-columns:230px minmax(0,1fr)}
+.rail{display:flex;flex-direction:column;min-width:0;background:#17283f;color:#e4ebf6;padding:27px 19px 22px;gap:40px}
+.rail-brand{display:flex;gap:11px;align-items:center;font-size:.95rem}
+.rail-icon{display:grid;place-items:center;place-content:center;color:#e8f1ff;background:#324e74;border:1px solid #48668b;border-radius:11px;flex:0 0 42px;height:42px;font-size:1.04rem;box-shadow:0 2px 6px #0e162a45}
+.rail-brand strong,.rail-brand small{display:block}
+.rail-brand small{color:#aabbd2;font-size:.78rem;margin-top:3px}
+.rail-label{display:block;margin:0 0 .72rem .55rem;font-size:.71rem;font-weight:750;letter-spacing:.13em;color:#adc0d9}
+.rail-link,.rail-foot a{display:flex;align-items:center;gap:.55rem;border-radius:8px;padding:.66rem .67rem;text-decoration:none;color:#edf3fb}
+.rail-link{background:#304764;font-weight:650;font-size:.92rem;border:1px solid #426080}
+.rail-foot{margin-top:auto;color:#b1c1d7;font-size:.86rem}
+.rail-foot a{margin-top:.7rem;line-height:1.35;color:#e2ebf6}
+.rail-foot a:hover{background:#29415e}
+.rail-demo{display:flex;align-items:center;gap:7px;margin-left:.65rem;font-size:.68rem;font-weight:735;letter-spacing:.1em;color:#aec0da}
+.rail-demo i{width:7px;height:7px;border-radius:100%;background:#a5c1e8}
+main{min-width:0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-height:64px;background:#fff;border-bottom:1px solid #dfe7f3;padding:10px clamp(1.05rem,3vw,2.25rem);color:#516480;font-size:.875rem}
+.top>div{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.top>div b{font-weight:500;color:#8395b1}
+.top>div strong{color:#243b5a}
+.top .ant-badge-status-text{font-size:.84rem;color:#546782!important}
+.workspace{padding:clamp(1rem,3vw,2.45rem);max-width:1450px;margin:0 auto}
+.page-title{display:flex;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.6rem}
+.page-title h1{font-size:clamp(2rem,4vw,2.78rem);line-height:1.12;letter-spacing:-.043em;font-weight:760;margin:.28rem 0 .45rem}
+.page-title p,.records-top p{margin:0;color:#52647e}
+.page-title .eyebrow{font-size:.73rem;font-weight:760;letter-spacing:.13em;color:#355780}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-bottom:1.2rem}
+.metric{min-width:0;min-height:110px;display:flex;align-items:flex-start;gap:.7rem;background:#fff;border:1px solid #dfe6f1;border-radius:12px;padding:.97rem .78rem;box-shadow:0 1px 3px #26447309}
+.stat-symbol{display:grid;place-items:center;place-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:9px;font-size:1rem}
+.stat-symbol.all{color:#2c507e;background:#e8effb}.stat-symbol.doing{color:#785513;background:#fbf0d4}.stat-symbol.urgent{color:#973c39;background:#fbe9e6}.stat-symbol.done{color:#2d654f;background:#e4f2e9}
+.metric p{font-size:.86rem;font-weight:650;color:#51637e;margin:0 0 .35rem}
+.metric strong{display:block;font-size:1.56rem;line-height:1.08;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.metric div:last-child span{display:block;margin-top:.31rem;font-size:.76rem;color:#5d708c}
+.records{border:1px solid #dde5f1;border-radius:13px;background:#fff;box-shadow:0 1px 3px #2644730c;scroll-margin-top:12px}
+.records-top{padding:1.1rem 1.15rem .65rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.records-top h2{margin:0 0 .24rem;font-size:1.15rem;font-weight:730}
+.records-top p,.local-note{font-size:.83rem;color:#546783}
+.local-note{border:1px solid #e4e9f2;border-radius:30px;padding:.25rem .55rem;white-space:nowrap}
+.filters{display:flex;gap:.52rem;align-items:center;flex-wrap:wrap;padding:.26rem 1.15rem 1rem}
+.filters .ant-input-affix-wrapper{width:240px;min-width:145px;margin:0}
+.filters .ant-select{min-width:112px}
+.table-holder{border-top:1px solid #e3eaf3;margin:0 .15rem .2rem;min-width:0}
+.subject{min-width:0;display:grid;gap:3px}
+.ticket-id{font-size:.74rem;letter-spacing:.035em;font-weight:700;color:#5a6e8d;font-variant-numeric:tabular-nums}
+.subject-link{font:650 .9rem/1.35 system-ui,sans-serif;padding:0;cursor:pointer;background:none;border:0;text-align:left;color:#294a77}
+.subject-link:hover{text-decoration:underline;text-underline-offset:.2em}
+.row-actions{display:flex;align-items:center;gap:2px}
+.row-actions .ant-btn{margin:0}
+.records .ant-tag{white-space:nowrap;font-size:.78rem}
+.records .ant-pagination{padding-right:1rem}
+.drawer-actions{display:flex;flex-wrap:wrap;justify-content:end;gap:.45rem}
+.drawer-description{margin:0 0 1.1rem;color:#52647e}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+@media(max-width:1110px){.desk{grid-template-columns:190px minmax(0,1fr)}.rail{padding-inline:13px}.stats{gap:.52rem}.metric{padding-inline:.6rem;gap:.46rem}.stat-symbol{width:29px;flex-basis:29px;height:29px}}
+@media(max-width:880px){.desk{grid-template-columns:1fr}.rail{flex-flow:row wrap;justify-content:space-between;gap:.65rem;align-items:center;padding:11px 1.05rem}.rail nav,.rail-demo{display:none}.rail-foot{margin:0}.rail-foot a{margin:0;padding:.3rem .07rem}.top{min-height:51px}}
+@media(max-width:620px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.metric{min-height:82px;padding:.58rem}.metric div:last-child span{display:none}.records-top,.filters{padding-inline:.7rem}.page-title{align-items:flex-start;flex-direction:column;margin-bottom:1rem}.filters .ant-input-affix-wrapper{width:100%}.filters .ant-select{min-width:95px;flex:1}.local-note{display:none}.top>div span,.top>div b{display:none}}
